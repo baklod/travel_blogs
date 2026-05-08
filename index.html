@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lakad — Southeast Asia & Philippines Travel Blog</title>
+    <meta
+      name="description"
+      content="A personal travel blog exploring the hidden gems of Southeast Asia and the Philippines."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- ══ NAVBAR ══ -->
+    <nav>
+      <div class="container nav-inner">
+        <a class="nav-logo" href="#" data-page="home">Lakad ✦</a>
+        <ul class="nav-links">
+          <li><a href="#" data-page="home">Home</a></li>
+          <li><a href="#" data-page="blog">Blog</a></li>
+          <li><a href="#" data-page="about">About</a></li>
+          <li><a href="#" data-page="contact">Contact</a></li>
+        </ul>
+        <button
+          class="hamburger"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  PAGE: HOME                                 -->
+    <!-- ═══════════════════════════════════════════ -->
+    <div id="home" class="page">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <p class="hero-eyebrow">A Travel Journal</p>
+          <h1>Discover the<br /><em>Soul of Asia</em></h1>
+          <p class="hero-desc">
+            Stories from the islands, mountains, and streets of Southeast Asia —
+            told one journey at a time.
+          </p>
+          <div class="hero-btns">
+            <a href="#" class="btn btn-primary" data-page="blog"
+              >Read the Blog</a
+            >
+            <a href="#" class="btn btn-outline" data-page="about"
+              >About the Traveler</a
+            >
+          </div>
+        </div>
+        <div class="hero-scroll">
+          <div class="scroll-line"></div>
+          <div class="scroll-icon" aria-hidden="true">
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <span>Scroll</span>
+        </div>
+      </section>
+
+      <!-- DESTINATIONS -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-label">Where I've Been</p>
+            <h2 class="section-title">Featured Destinations</h2>
+            <p class="section-intro">
+              From the rice terraces of Banaue to the turquoise bays of El Nido
+              — every place tells a different story.
+            </p>
+          </div>
+          <div class="destinations-grid">
+            <div class="dest-card" data-page="blog" style="cursor: pointer">
+              <img
+                src="https://images.unsplash.com/photo-1501179691627-eeaa65ea017c?w=900&q=80"
+                alt="Palawan"
+                loading="lazy"
+              />
+              <div class="dest-info">
+                <p class="dest-tag">Philippines</p>
+                <h3 class="dest-name">Palawan</h3>
+                <p class="dest-count">8 articles</p>
+              </div>
+            </div>
+            <div class="dest-card" data-page="blog" style="cursor: pointer">
+              <img
+                src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=700&q=80"
+                alt="Bali, Indonesia"
+                loading="lazy"
+              />
+              <div class="dest-info">
+                <p class="dest-tag">Indonesia</p>
+                <h3 class="dest-name">Bali</h3>
+                <p class="dest-count">5 articles</p>
+              </div>
+            </div>
+            <div class="dest-card" data-page="blog" style="cursor: pointer">
+              <img
+                src="https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?w=700&q=80"
+                alt="Chiang Mai, Thailand"
+                loading="lazy"
+              />
+              <div class="dest-info">
+                <p class="dest-tag">Thailand</p>
+                <h3 class="dest-name">Chiang Mai</h3>
+                <p class="dest-count">4 articles</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LATEST POSTS -->
+      <section class="section section-alt">
+        <div class="container">
+          <div
+            class="section-header d-flex justify-content-between align-items-end flex-wrap gap-3"
+          >
+            <div>
+              <p class="section-label">Fresh from the Road</p>
+              <h2 class="section-title">Latest Stories</h2>
+            </div>
+            <a
+              href="#"
+              class="btn btn-primary"
+              data-page="blog"
+              style="background: var(--accent)"
+              >All Posts →</a
+            >
+          </div>
+          <div class="blog-grid">
+            <article class="blog-card" data-page="blog">
+              <div class="blog-thumb">
+                <img
+                  src="https://images.unsplash.com/photo-1504214208698-ea1916a2195a?w=700&q=80"
+                  alt="Batanes Islands"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta">
+                  <span class="tag">Islands</span>
+                  <span>May 2, 2025</span>
+                  <span>· 8 min read</span>
+                </div>
+                <h3 class="blog-title">
+                  Batanes: The Philippines' Last Frontier
+                </h3>
+                <p class="blog-excerpt">
+                  Wind-swept stone houses, rolling hills and the warmth of the
+                  Ivatan people — Batanes is unlike anywhere else on Earth.
+                </p>
+                <span class="blog-read">Read More</span>
+              </div>
+            </article>
+
+            <article class="blog-card" data-page="blog">
+              <div class="blog-thumb">
+                <img
+                  src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=700&q=80"
+                  alt="Hanoi Street Food"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta">
+                  <span class="tag">Food</span>
+                  <span>Apr 18, 2025</span>
+                  <span>· 6 min read</span>
+                </div>
+                <h3 class="blog-title">
+                  A First-Timer's Guide to Hanoi Street Food
+                </h3>
+                <p class="blog-excerpt">
+                  Bún bò, bánh mì, and egg coffee — navigating the incredible
+                  world of Hanoi's street food scene without a map.
+                </p>
+                <span class="blog-read">Read More</span>
+              </div>
+            </article>
+
+            <article class="blog-card" data-page="blog">
+              <div class="blog-thumb">
+                <img
+                  src="https://images.unsplash.com/photo-1506665531195-3566af2b4dfa?w=700&q=80"
+                  alt="Bohol Chocolate Hills"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta">
+                  <span class="tag">Nature</span>
+                  <span>Mar 30, 2025</span>
+                  <span>· 5 min read</span>
+                </div>
+                <h3 class="blog-title">
+                  48 Hours in Bohol: Beyond the Chocolate Hills
+                </h3>
+                <p class="blog-excerpt">
+                  Yes, the Chocolate Hills are stunning. But Bohol's real magic
+                  is in its slow rivers, tarsiers, and local lechon.
+                </p>
+                <span class="blog-read">Read More</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT TEASER -->
+      <section class="section">
+        <div class="container about-grid">
+          <div class="about-image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=800&q=80"
+              alt="Traveler in Asia"
+              loading="lazy"
+            />
+            <div class="about-badge">
+              <span class="num">30+</span>
+              <span class="lbl">Destinations</span>
+            </div>
+          </div>
+          <div class="about-text">
+            <p class="section-label">The Person Behind the Blog</p>
+            <h2 class="section-title">Hi, I'm Maya — a wanderer from Bicol.</h2>
+            <p>
+              I started Lakad because I believed that Southeast Asia deserved
+              more than just listicles. Each post here is a genuine experience —
+              sometimes messy, always honest.
+            </p>
+            <p>
+              Born and raised in Naga City, I've spent the last few years
+              trading classrooms for mountains, and meetings for markets.
+            </p>
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="num">4+</span
+                ><span class="lbl">Years Traveling</span>
+              </div>
+              <div class="stat-item">
+                <span class="num">17</span
+                ><span class="lbl">Provinces Visited</span>
+              </div>
+              <div class="stat-item">
+                <span class="num">120</span
+                ><span class="lbl">Stories Written</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary" data-page="about"
+              >My Full Story</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- NEWSLETTER -->
+      <div class="newsletter-wrap">
+        <div class="container">
+          <p class="section-label" style="justify-content: center">
+            Stay Connected
+          </p>
+          <h2>Never Miss a Journey</h2>
+          <p>
+            Get new posts, travel tips, and hidden gem guides delivered straight
+            to your inbox — no spam, ever.
+          </p>
+          <form class="newsletter-form" novalidate>
+            <input
+              type="email"
+              placeholder="your@email.com"
+              aria-label="Email address"
+            />
+            <button type="submit">Subscribe</button>
+          </form>
+          <p class="newsletter-msg"></p>
+        </div>
+      </div>
+    </div>
+    <!-- /home -->
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  PAGE: BLOG                                 -->
+    <!-- ═══════════════════════════════════════════ -->
+    <div id="blog" class="page">
+      <div class="page-hero">
+        <div class="container">
+          <p
+            class="section-label"
+            style="justify-content: center; color: var(--clay)"
+          >
+            All Stories
+          </p>
+          <h1>The Travel Journal</h1>
+          <p>
+            Guides, reflections, and firsthand accounts from across Southeast
+            Asia and the Philippines.
+          </p>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="islands">Islands</button>
+            <button class="filter-btn" data-filter="food">Food</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="culture">Culture</button>
+            <button class="filter-btn" data-filter="budget">Budget Tips</button>
+          </div>
+
+          <div class="blog-grid">
+            <article class="blog-card" data-cat="islands">
+              <div class="blog-thumb">
+                <img
+                  src="https://images.unsplash.com/photo-1504214208698-ea1916a2195a?w=700&q=80"
+                  alt="Batanes"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta">
+                  <span class="tag">Islands</span><span>May 2, 2025</span
+                  ><span>· 8 min</span>
+                </div>
+                <h3 class="blog-title">
+                  Batanes: The Philippines' Last Frontier
+                </h3>
+                <p class="blog-excerpt">
+                  Wind-swept stone houses, rolling hills and the warmth of the
+                  Ivatan people — Batanes is unlike anywhere else on Earth.
+                </p>
+                <span class="blog-read">Read More</span>
+              </div>
+            </article>
+
+            <article class="blog-card" data-cat="food">
+              <div class="blog-thumb">
+                <img
+                  src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=700&q=80"
+                  alt="Hanoi"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta">
+                  <span class="tag">Food</span><span>Apr 18, 2025</span
+                  ><span>· 6 min</span>
+                </div>
+                <h3 class="blog-title">
+                  A First-Timer's Guide to Hanoi Street Food
+                </h3>
+                <p class="blog-excerpt">
+                  Bún bò, bánh mì, and egg coffee — navigating the incredible
+                  world of Hanoi's street food scene without a map.
+                </p>
+                <span class="blog-read">Read More</span>
+              </div>
+            </article>
+
+            <article class="blog-card" data-cat="nature">
+              <div class="blog-thumb">
+                <img
+                  src="https://images.unsplash.com/photo-1506665531195-3566af2b4dfa?w=700&q=80"
+                  alt="Bohol"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta">
+                  <span class="tag">Nature</span><span>Mar 30, 2025</span
+                  ><span>· 5 min</span>
+                </div>
+                <h3 class="blog-title">
+                  48 Hours in Bohol: Beyond the Chocolate Hills
+                </h3>
+                <p class="blog-excerpt">
+                  Yes, the Chocolate Hills are stunning. But Bohol's real magic
+                  is in its slow rivers, tarsiers, and local lechon.
+                </p>
+                <span class="blog-read">Read More</span>
+              </div>
+            </article>
+
+            <article class="blog-card" data-cat="culture">
+              <div class="blog-thumb">
+                <img
+                  src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=700&q=80"
+                  alt="Bali temples"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta">
+                  <span class="tag">Culture</span><span>Mar 5, 2025</span
+                  ><span>· 7 min</span>
+                </div>
+                <h3 class="blog-title">
+                  Bali's Temples and the Art of Slowing Down
+                </h3>
+                <p class="blog-excerpt">
+                  Tanah Lot at sunset. Tirta Empul in the morning mist. How
+                  three days in Bali changed how I travel.
+                </p>
+                <span class="blog-read">Read More</span>
+              </div>
+            </article>
+
+            <article class="blog-card" data-cat="budget">
+              <div class="blog-thumb">
+                <img
+                  src="https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?w=700&q=80"
+                  alt="Chiang Mai"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta">
+                  <span class="tag">Budget Tips</span><span>Feb 20, 2025</span
+                  ><span>· 9 min</span>
+                </div>
+                <h3 class="blog-title">
+                  Chiang Mai on ₱2,000 a Day: Is It Possible?
+                </h3>
+                <p class="blog-excerpt">
+                  Temples, night markets, and cooking classes — I tried to do it
+                  all on a shoestring budget. Here's what worked.
+                </p>
+                <span class="blog-read">Read More</span>
+              </div>
+            </article>
+
+            <article class="blog-card" data-cat="islands">
+              <div class="blog-thumb">
+                <img
+                  src="https://images.unsplash.com/photo-1501179691627-eeaa65ea017c?w=700&q=80"
+                  alt="El Nido"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta">
+                  <span class="tag">Islands</span><span>Jan 14, 2025</span
+                  ><span>· 10 min</span>
+                </div>
+                <h3 class="blog-title">
+                  El Nido Island Hopping: The Honest Review
+                </h3>
+                <p class="blog-excerpt">
+                  Tour A, B, C, and D — I did them all. Here's which tours are
+                  worth it and which ones you can skip.
+                </p>
+                <span class="blog-read">Read More</span>
+              </div>
+            </article>
+
+            <article class="blog-card" data-cat="food">
+              <div class="blog-thumb">
+                <img
+                  src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=700&q=80"
+                  alt="Filipino food"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta">
+                  <span class="tag">Food</span><span>Dec 28, 2024</span
+                  ><span>· 6 min</span>
+                </div>
+                <h3 class="blog-title">
+                  Bicolano Dishes You Need to Try Before You Die
+                </h3>
+                <p class="blog-excerpt">
+                  Laing, Bicol Express, and kinunot na pagi — a love letter to
+                  the fiery, coconut-rich cuisine of the Bicol region.
+                </p>
+                <span class="blog-read">Read More</span>
+              </div>
+            </article>
+
+            <article class="blog-card" data-cat="culture">
+              <div class="blog-thumb">
+                <img
+                  src="https://images.unsplash.com/photo-1555400082-9e0ea6a1de43?w=700&q=80"
+                  alt="Hoi An lanterns"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta">
+                  <span class="tag">Culture</span><span>Nov 10, 2024</span
+                  ><span>· 5 min</span>
+                </div>
+                <h3 class="blog-title">
+                  Hoi An After Dark: A Night of Lanterns and Noodles
+                </h3>
+                <p class="blog-excerpt">
+                  The ancient town of Hoi An transforms completely after
+                  sundown. Lanterns, live music, and Cao Lầu — a perfect
+                  evening.
+                </p>
+                <span class="blog-read">Read More</span>
+              </div>
+            </article>
+
+            <article class="blog-card" data-cat="budget">
+              <div class="blog-thumb">
+                <img
+                  src="https://images.unsplash.com/photo-1519451241324-20b4ea2c4220?w=700&q=80"
+                  alt="Backpack travel"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-body">
+                <div class="blog-meta">
+                  <span class="tag">Budget Tips</span><span>Oct 5, 2024</span
+                  ><span>· 11 min</span>
+                </div>
+                <h3 class="blog-title">
+                  The Ultimate Packing List for Southeast Asia
+                </h3>
+                <p class="blog-excerpt">
+                  After 15 trips and many over-packed bags, I've finally figured
+                  out exactly what to bring — and what to leave home.
+                </p>
+                <span class="blog-read">Read More</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Comments section on blog page -->
+          <div class="comments-section mt-5">
+            <h3>Reader Comments</h3>
+            <div id="commentList">
+              <div class="comment-item">
+                <div class="comment-avatar" style="background: #2e5d4b">JD</div>
+                <div class="comment-body">
+                  <strong>Juan dela Cruz</strong><time> · Apr 25, 2025</time>
+                  <p>
+                    This blog is gold! Nagawi ako sa Batanes last March because
+                    of your previous post. Keep it up! 🙏
+                  </p>
+                </div>
+              </div>
+              <div class="comment-item">
+                <div class="comment-avatar" style="background: #c8a882">SR</div>
+                <div class="comment-body">
+                  <strong>Sofia Reyes</strong><time> · Apr 10, 2025</time>
+                  <p>
+                    The Hanoi guide is so helpful! Bookmarking this for my trip
+                    next month. Do you recommend staying in the Old Quarter?
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="comment-form-wrap">
+              <h4>Leave a Comment</h4>
+              <form id="commentForm" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="commenterName">Your Name *</label>
+                    <input
+                      type="text"
+                      id="commenterName"
+                      placeholder="Juan dela Cruz"
+                      required
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="commenterEmail">Email (not published)</label>
+                    <input
+                      type="email"
+                      id="commenterEmail"
+                      placeholder="juan@email.com"
+                    />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="commentText">Your Comment *</label>
+                  <textarea
+                    id="commentText"
+                    placeholder="Share your thoughts or travel experience..."
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">
+                  Post Comment →
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <!-- /blog -->
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  PAGE: ABOUT                               -->
+    <!-- ═══════════════════════════════════════════ -->
+    <div id="about" class="page">
+      <div class="page-hero">
+        <div class="container">
+          <p
+            class="section-label"
+            style="justify-content: center; color: var(--clay)"
+          >
+            The Traveler
+          </p>
+          <h1>About Maya</h1>
+          <p>
+            Bicolana, chronic wanderer, and firm believer that the best meals
+            happen in markets.
+          </p>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container about-grid">
+          <div class="about-image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=800&q=80"
+              alt="Maya traveling"
+              loading="lazy"
+            />
+            <div class="about-badge">
+              <span class="num">30+</span>
+              <span class="lbl">Destinations</span>
+            </div>
+          </div>
+          <div class="about-text">
+            <p class="section-label">My Story</p>
+            <h2 class="section-title">From Naga to the World</h2>
+            <p>
+              I grew up in Naga City, Camarines Sur — a place surrounded by
+              mountains, rivers, and some of the best food in the Philippines.
+              Travel wasn't something I grew up doing. It was something I
+              discovered in my mid-twenties, almost by accident.
+            </p>
+            <p>
+              My first solo trip was a 3-day bus ride to Sagada. I was
+              terrified. I didn't know how to pack, how to talk to strangers, or
+              how to find a guesthouse. But I came home completely transformed —
+              and I've never really stopped since.
+            </p>
+            <p>
+              Lakad (Tagalog for "to walk" or "to journey") is my way of making
+              sense of all the places I've been. I write for fellow Filipinos
+              who want to travel but feel intimidated by the cost, the language,
+              or the uncertainty. You don't have to be rich to explore the
+              world. You just have to start.
+            </p>
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="num">4+</span
+                ><span class="lbl">Years Traveling</span>
+              </div>
+              <div class="stat-item">
+                <span class="num">17</span
+                ><span class="lbl">Provinces Visited</span>
+              </div>
+              <div class="stat-item">
+                <span class="num">8</span
+                ><span class="lbl">Countries Explored</span>
+              </div>
+              <div class="stat-item">
+                <span class="num">120</span
+                ><span class="lbl">Stories Written</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary" data-page="contact"
+              >Say Hello →</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div
+            class="section-header text-center"
+            style="max-width: 600px; margin: 0 auto 3.5rem"
+          >
+            <p class="section-label" style="justify-content: center">
+              What I Believe
+            </p>
+            <h2 class="section-title">My Travel Philosophy</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div
+                style="
+                  padding: 2rem;
+                  border: 1px solid var(--border);
+                  height: 100%;
+                "
+              >
+                <div style="font-size: 1.8rem; margin-bottom: 1rem">🗺️</div>
+                <h4 style="font-size: 1.2rem; margin-bottom: 0.75rem">
+                  Slow travel is better travel
+                </h4>
+                <p style="font-size: 0.88rem; color: var(--muted)">
+                  Rushing through 10 countries in 2 weeks means you've seen
+                  nothing. I'd rather spend a week in one place and actually
+                  feel it.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div
+                style="
+                  padding: 2rem;
+                  border: 1px solid var(--border);
+                  height: 100%;
+                "
+              >
+                <div style="font-size: 1.8rem; margin-bottom: 1rem">🍜</div>
+                <h4 style="font-size: 1.2rem; margin-bottom: 0.75rem">
+                  Food is the best introduction
+                </h4>
+                <p style="font-size: 0.88rem; color: var(--muted)">
+                  Before I visit any destination, I research the food. A
+                  culture's cuisine tells you everything you need to know about
+                  its people.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div
+                style="
+                  padding: 2rem;
+                  border: 1px solid var(--border);
+                  height: 100%;
+                "
+              >
+                <div style="font-size: 1.8rem; margin-bottom: 1rem">💬</div>
+                <h4 style="font-size: 1.2rem; margin-bottom: 0.75rem">
+                  Talk to the locals
+                </h4>
+                <p style="font-size: 0.88rem; color: var(--muted)">
+                  TripAdvisor won't tell you about the best lomi house on the
+                  mountain. The taho vendor at 6am will.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <!-- /about -->
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  PAGE: CONTACT                              -->
+    <!-- ═══════════════════════════════════════════ -->
+    <div id="contact" class="page">
+      <div class="page-hero">
+        <div class="container">
+          <p
+            class="section-label"
+            style="justify-content: center; color: var(--clay)"
+          >
+            Get in Touch
+          </p>
+          <h1>Say Hello</h1>
+          <p>
+            Collaborations, reader questions, or just want to share your travel
+            story? I'd love to hear from you.
+          </p>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <div class="contact-info">
+            <h3>Let's Connect</h3>
+            <p>
+              Whether you're a fellow traveler, a brand looking to collaborate,
+              or someone planning their first trip to the Philippines — my inbox
+              is always open.
+            </p>
+
+            <div class="contact-detail">
+              <div class="contact-icon">📍</div>
+              <div class="contact-detail-text">
+                <strong>Based In</strong>
+                <span>Naga City, Camarines Sur, Philippines</span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-icon">📧</div>
+              <div class="contact-detail-text">
+                <strong>Email</strong>
+                <span>hello@lakad.ph</span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-icon">⏱️</div>
+              <div class="contact-detail-text">
+                <strong>Response Time</strong>
+                <span>Usually within 1–2 business days</span>
+              </div>
+            </div>
+
+            <div style="margin-top: 2.5rem">
+              <p
+                style="
+                  font-size: 0.78rem;
+                  letter-spacing: 0.12em;
+                  text-transform: uppercase;
+                  color: var(--dark);
+                  font-weight: 500;
+                  margin-bottom: 1rem;
+                "
+              >
+                Find Me On
+              </p>
+              <div class="social-links" style="gap: 0.75rem">
+                <a href="#" title="Instagram" aria-label="Instagram">
+                  <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                </a>
+                <a href="#" title="YouTube" aria-label="YouTube">
+                  <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+                </a>
+                <a href="#" title="TikTok" aria-label="TikTok">
+                  <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName">First Name *</label>
+                  <input
+                    type="text"
+                    id="firstName"
+                    placeholder="Juan"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="lastName">Last Name *</label>
+                  <input
+                    type="text"
+                    id="lastName"
+                    placeholder="dela Cruz"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="juan@email.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="subject">What's this about?</label>
+                <select id="subject">
+                  <option value="">Select a topic...</option>
+                  <option>Travel Question</option>
+                  <option>Collaboration / Sponsorship</option>
+                  <option>Guest Post Inquiry</option>
+                  <option>Just Saying Hi 👋</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Your Message *</label>
+                <textarea
+                  id="message"
+                  placeholder="Tell me where you're headed or what's on your mind..."
+                  required
+                ></textarea>
+              </div>
+              <div class="form-submit">
+                <button type="submit">Send Message →</button>
+              </div>
+              <div class="form-msg" id="formMsg"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+    <!-- /contact -->
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="nav-logo" href="#" data-page="home">Lakad ✦</a>
+            <p>
+              A personal travel journal exploring the beauty of Southeast Asia
+              and the Philippines — one story at a time.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="#" data-page="home">Home</a></li>
+              <li><a href="#" data-page="blog">Blog</a></li>
+              <li><a href="#" data-page="about">About</a></li>
+              <li><a href="#" data-page="contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Categories</h4>
+            <ul>
+              <li><a href="#" data-page="blog">Philippine Islands</a></li>
+              <li><a href="#" data-page="blog">Food & Markets</a></li>
+              <li><a href="#" data-page="blog">Nature & Hikes</a></li>
+              <li><a href="#" data-page="blog">Budget Travel</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2025 Lakad. Made with ☕ in Naga City.</span>
+          <div class="social-links">
+            <a href="#" title="Instagram" aria-label="Instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="#" title="YouTube" aria-label="YouTube">
+              <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </a>
+            <a href="#" title="TikTok" aria-label="TikTok">
+              <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button
+      id="backToTop"
+      aria-label="Back to top"
+      title="Back to top"
+      style="display: none"
+    >
+      <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="main.js"></script>
+  </body>
+</html>
